@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KLJ Building Services Ltd</title>
+
+<style>
+body{
+margin:0;
+font-family:Arial,Helvetica,sans-serif;
+background:#111;
+color:white;
+text-align:center;
+}
+
+header{
+padding:40px 20px;
+}
+
+.logo{
+max-width:220px;
+margin-bottom:20px;
+}
+
+h1{
+font-size:34px;
+margin-bottom:5px;
+}
+
+h2{
+color:#19a9ff;
+font-weight:normal;
+margin-top:0;
+}
+
+.buttons{
+display:flex;
+flex-direction:column;
+gap:15px;
+max-width:320px;
+margin:30px auto;
+}
+
+.button{
+padding:16px;
+border-radius:12px;
+text-decoration:none;
+font-weight:bold;
+font-size:18px;
+color:white;
+}
+
+.call{background:#19a9ff;}
+.email{background:#57d11b;}
+.review{background:#ffffff;color:#111;}
+.contact{background:#333;}
+
+section{
+padding:30px 20px;
+max-width:900px;
+margin:auto;
+}
+
+.services{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+gap:15px;
+margin-top:20px;
+}
+
+.service{
+background:#1f1f1f;
+padding:20px;
+border-radius:12px;
+}
+
+footer{
+padding:40px 20px;
+background:#000;
+margin-top:40px;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<img src="logo.png" class="logo" alt="KLJ Logo">
+
+<h1>KLJ Building Services Ltd</h1>
+
+<h2>Trusted Building & Property Services</h2>
+
+<p><strong>Bristol & Surrounding Areas</strong></p>
+
+<div class="buttons">
+
+<a class="button call" href="tel:07525750283">
+📞 Call Now
+</a>
+
+<a class="button email" href="mailto:kljbuildingservicesltd@hotmail.com">
+✉️ Email Us
+</a>
+
+<a class="button contact" href="KLJ_Building_Services.vcf">
+💾 Save Contact
+</a>
+
+<a class="button review" href="https://g.page/r/CeWJ6U0XBvrgEBM/review">
+⭐ Leave a Google Review
+</a>
+
+</div>
+
+</header>
+
+<section>
+
+<h2>Our Services</h2>
+
+<div class="services">
+
+<div class="service">🏠 House Extensions</div>
+
+<div class="service">🔨 Renovations</div>
+
+<div class="service">🧱 Brickwork</div>
+
+<div class="service">🏡 Roofing</div>
+
+<div class="service">🛠 Property Maintenance</div>
+
+<div class="service">🌿 Landscaping</div>
+
+<div class="service">🚧 General Building</div>
+
+<div class="service">🪨 Driveways & Patios</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2>Why Choose KLJ?</h2>
+
+<p>✔ Free Quotes</p>
+
+<p>✔ Fully Insured</p>
+
+<p>✔ Reliable & Professional</p>
+
+<p>✔ High Quality Workmanship</p>
+
+<p>✔ Friendly Service</p>
+
+</section>
+
+<footer>
+
+<h2>Contact Us</h2>
+
+<p>📞 07525 750283</p>
+
+<p>✉️ kljbuildingservicesltd@hotmail.com</p>
+
+<p><strong>Bristol & Surrounding Areas</strong></p>
+
+</footer>
+
+</body>
+</html>
